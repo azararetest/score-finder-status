@@ -1,7 +1,15 @@
-
-"CODE-NAME": {
-  "active": false,
+{
+  "enabled": true,
+  "offlineDays": 1,
   "title": "",
   "message": "",
-  "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+  "contact": "",
+  "image": "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+  "codes": {
+    "OWNER-01": { "active": false },
+    "FRIEND-02": { "active": false },
+    "FRIEND-03": { "active": false },
+    "MOUNIRR": { "active": false },
+    "MOUNIR": { "active": false }
+  }
 }
